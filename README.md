@@ -17,7 +17,3 @@ Hi there! I’m learning CUDA and low-level software development. I love knowing
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=kizaru424&limit=5&theme=midnight-purple&combine_all_yearly_contributions=true)
 
----
-[![](https://komarev.com/ghpvc/?username=kizaru424&icon=9&color=1)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
